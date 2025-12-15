@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-navy-dark: #1e3a5f;
+    --color-navy: #2c4d73;
+    --color-navy-light: #3d5f87;
+    --color-gold: #b8956a;
+    --color-gold-light: #caa67d;
+    --color-gold-dark: #a68559;
+    --color-text-light: #ffffff;
+    --color-text-gray: #e0e0e0;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Merriweather', Georgia, serif;
+  }
+}
